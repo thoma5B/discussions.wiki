@@ -1,3 +1,5 @@
+:<math> \mathbf{u}^\mathrm{T} \mathbf{A} \mathbf{v} = 0. </math>
+
 We are interested in a probability distribution $\rho:X \rightarrow \mathbb R_+$, such that
 
  1.  (Constraints) $ d_i^{-1} (\rho d\mathcal L ) =  \mathbb P_i$, i.e. $\forall B \subseteq \mathbb R $  we have $\int 1_{\{d_i(x) \in B \} }\rho(x) d \mathcal L(x) = \mathbb P_i(B)$. 
