@@ -1,4 +1,4 @@
-:<math>  </math>
+#Suggestion
 
 We are interested in a probability distribution $\rho:X \rightarrow \mathbb R_+$, such that
 
